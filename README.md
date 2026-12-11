@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Eldor Akhmedov 👋
 
-<!--
-**Akhmedov1231/Akhmedov1231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Financial Analyst at Imkon Consulting · MSc Financial Risk & Data Analysis at Sapienza University of Rome · Founder of FinSight
 
-Here are some ideas to get you started:
+I work on financial modeling, risk analytics and forecasting – turning financial data into decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I work with**
+- Python, R, Excel, Google Sheets
+- Time-series forecasting (ETS, ARIMA, Theta), scenario analysis, Monte Carlo simulation
+- Financial statement analysis, operational risk, KPI design
+
+**Projects**
+- **FinSight** – a "digital CFO" platform for SMEs in Uzbekistan (in development, private)
+- **BagDrop** – luggage storage booking platform for tourists in Uzbekistan (Next.js, Supabase)
+
+📫 ahmedoveldor07@gmail.com · [LinkedIn](https://www.linkedin.com/in/eldor-akhmedov)
